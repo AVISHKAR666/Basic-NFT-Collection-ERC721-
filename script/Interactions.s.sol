@@ -6,7 +6,6 @@ import {BasicNft} from "../src/BasicNft.sol";
 import {DevOpsTools} from "lib/foundry-devops/src/DevOpsTools.sol";
 
 contract MintBasicNft is Script {
-
     string public constant PUG = "ipfs.io.ipfs/QmaRuvG69gZhtDSGjiEeULgLhnG5zums2dB26sXSpFtYZZ";
 
     function run() external {
@@ -18,6 +17,5 @@ contract MintBasicNft is Script {
         vm.startBroadcast();
         BasicNft(contractAddress).mintNft(PUG);
         vm.stopBroadcast();
-
     }
 }

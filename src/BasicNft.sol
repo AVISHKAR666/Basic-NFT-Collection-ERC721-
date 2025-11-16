@@ -7,7 +7,7 @@ contract BasicNft is ERC721 {
     uint256 public s_tokenCounter;
     mapping(uint256 => string) private s_tokenIdToUri;
 
-    constructor () ERC721("Dogie", "DOG") {
+    constructor() ERC721("Dogie", "DOG") {
         s_tokenCounter = 0;
     }
 
@@ -17,7 +17,7 @@ contract BasicNft is ERC721 {
         s_tokenCounter++;
     }
 
-    function tokenURI(uint256 tokenId) public view override returns(string memory) {
-        return s_tokenIdToUri[tokenId];       
+    function tokenURI(uint256 tokenId) public view override returns (string memory) {
+        return s_tokenIdToUri[tokenId];
     }
 }

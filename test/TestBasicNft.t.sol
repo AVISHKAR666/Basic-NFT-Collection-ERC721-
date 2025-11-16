@@ -13,13 +13,13 @@ contract TestBasicNft is Test {
 
     function setUp() public {
         deployer = new DeployBasicNft();
-        basicNft = deployer.run();    
+        basicNft = deployer.run();
     }
 
     function testTokenNameIsCorrect() public view {
-        string memory actualName = "Dogie" ;
+        string memory actualName = "Dogie";
         string memory expectedName = basicNft.name();
-        assert( keccak256(abi.encodePacked(actualName)) == keccak256(abi.encodePacked(expectedName)) );
+        assert(keccak256(abi.encodePacked(actualName)) == keccak256(abi.encodePacked(expectedName)));
     }
 
     function testCanMintAndHaveBalance() public {
